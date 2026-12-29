@@ -40,8 +40,8 @@ public class CandidateFound{
         for(int i = 0 ; i < n; i++){
             String rr = sc.next();
             String nn = sc.next();
-            double cc = sc.nextDouble();
-            map.put(rr , new ExamResult(rr,nn,cc));
+            double cg = sc.nextDouble();
+            map.put(rr , new ExamResult(rr,nn,cg));
         } 
         String qurey = sc.next();
         if(map.containsKey(qurey)){
